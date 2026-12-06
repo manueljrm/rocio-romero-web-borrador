@@ -307,3 +307,33 @@ strong{font-weight:500}
 .hero-t .entradilla{color:var(--on-dark-muted)}
 #precios .lista-precios{max-width:46rem}
 #precios .nota{max-width:46rem}
+
+/* ---------- Embudo de servicio (dic 2026) ---------- */
+.lista-precios.con-pedir li{align-items:center}
+.lista-precios .pedir{flex:none;display:inline-flex;align-items:center;gap:.35rem;margin-left:.4rem;padding:.4rem .8rem;min-height:40px;border-radius:999px;background:var(--ink);color:var(--gold-l);font-size:.85rem;font-weight:500;text-decoration:none;transition:background .25s}
+.lista-precios .pedir svg{width:16px;height:16px}
+.lista-precios .pedir:hover{background:var(--bronze-d);color:#fff}
+@media (max-width:520px){.lista-precios.con-pedir li{display:grid;grid-template-columns:1fr auto auto;gap:.7rem}.lista-precios.con-pedir .puntos{display:none}.lista-precios .pedir span{display:none}.lista-precios .pedir{padding:.45rem .6rem;margin:0}}
+.foto-pendiente.vertical{aspect-ratio:9/16;max-width:min(320px,62vw);margin:0 auto;border-radius:24px}
+.video-hueco{width:100%}
+.galeria{display:grid;gap:1.2rem;margin-top:2.5rem}
+.galeria .foto-pendiente{border-radius:6px}
+@media (min-width:820px){.galeria{grid-template-columns:repeat(3,1fr)}}
+.tabla-comp{margin-top:2.5rem;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tabla-comp table{width:100%;min-width:560px;border-collapse:collapse;font-size:.98rem}
+.tabla-comp th,.tabla-comp td{padding:.9rem .8rem;text-align:left;vertical-align:top;border-bottom:1px solid rgba(140,106,47,.18)}
+.tabla-comp thead th{font-family:var(--serif);font-weight:500;font-size:1.2rem;color:var(--ink)}
+.tabla-comp tbody th{font-weight:500;color:var(--muted);width:24%}
+.tabla-comp .nuestra{background:var(--ink);color:var(--on-dark)}
+.tabla-comp thead .nuestra{color:var(--gold-l);border-radius:6px 6px 0 0}
+.tabla-comp tbody tr:last-child .nuestra{border-radius:0 0 6px 6px}
+@media (max-width:640px){
+  .tabla-comp table{min-width:0}
+  .tabla-comp thead{display:none}
+  .tabla-comp tr{display:block;margin-bottom:1rem;background:#fff;border:1px solid rgba(140,106,47,.18);border-radius:6px;overflow:hidden}
+  .tabla-comp tbody th{display:block;width:auto;padding:.8rem 1rem .4rem;border:0;font-family:var(--serif);font-size:1.2rem;color:var(--ink)}
+  .tabla-comp td{display:grid;grid-template-columns:42% 1fr;gap:.6rem;padding:.55rem 1rem;border:0;border-top:1px solid rgba(140,106,47,.1)}
+  .tabla-comp td::before{content:attr(data-col);color:var(--muted);font-size:.88rem}
+  .tabla-comp td.nuestra::before{color:var(--gold-l)}
+  .tabla-comp tbody tr:last-child .nuestra{border-radius:0}
+}
